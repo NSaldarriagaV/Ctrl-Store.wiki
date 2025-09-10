@@ -1,4 +1,4 @@
-# 📦 Entregable – Ctrl+Store
+# Entregable – Ctrl+Store
 
 ## 1. Logo del proyecto
 ![Logo Ctrl-Store](URL_O_RUTA_DEL_LOGO)
