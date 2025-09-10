@@ -14,8 +14,7 @@ Este proyecto busca ofrecer una solución integral para la venta en línea de pr
 
 ## Páginas principales de la wiki
 - [Entregable](./Entregable)  
-- [Guía de estilo de programación](./Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)  
-- [Reglas de programación](./Reglas-de-programaci%C3%B3n)  
+- [Guía de estilo de programación](https://github.com/NSaldarriagaV/Ctrl-Store/wiki/Gu%C3%ADa-de-Estilos)  
 - [Funcionalidades interesantes](./Funcionalidades-interesantes)  
 - [Pantallazos](./Pantallazos)  
 
