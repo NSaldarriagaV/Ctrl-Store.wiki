@@ -1,7 +1,7 @@
 # Entregable – Ctrl+Store
 
 ## 1. Logo del proyecto
-![Logo Ctrl-Store](URL_O_RUTA_DEL_LOGO)
+<img width="253" height="101" alt="image" src="https://github.com/user-attachments/assets/1dc0bfd0-ccc6-4693-bbf4-7abeb4e5ce34" />
 
 ---
 
@@ -30,11 +30,11 @@ Ctrl-Store es una plataforma de comercio electrónico desarrollada en Django baj
 ---
 
 ## 3. Diagrama de clases
-![Diagrama de Clases](URL_O_RUTA_DEL_DIAGRAMA_DE_CLASES)
+<img width="1050" height="653" alt="image" src="https://github.com/user-attachments/assets/f926f2e0-c48f-458c-8990-abf1575d59e8" />
 
 ---
 
 ## 4. Diagrama de arquitectura
-![Diagrama de Arquitectura](URL_O_RUTA_DEL_DIAGRAMA_DE_ARQUITECTURA)
+<img width="1571" height="606" alt="ctrlstore_architecture_MVT drawio" src="https://github.com/user-attachments/assets/b3d99e2e-14cb-48b8-b61d-0b7ce8ff89a5" />
 
 ---
