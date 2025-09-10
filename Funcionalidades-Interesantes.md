@@ -4,8 +4,8 @@ Además de las operaciones básicas de crear, leer, actualizar y eliminar (CRUD)
 
 ---
 
-## 1. Búsqueda de productos por nombre
-- **Descripción:** El usuario puede buscar productos mediante una barra de búsqueda en el catálogo.  
+## 1. Búsqueda de productos por categoría
+- **Descripción:** El usuario puede buscar productos mediante un filtro de búsqueda en el catálogo.  
 - **Implementación:** `catalog/views.py`, función `product_list`, línea 6.  
 
 ---
