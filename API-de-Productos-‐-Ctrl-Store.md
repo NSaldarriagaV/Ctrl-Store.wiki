@@ -128,7 +128,7 @@ fetch('https://tu-dominio.com/api/products/in-stock/')
 
 ## Documentación Completa
 
-Para más detalles, ejemplos y casos de uso, consulta: [`docs/API_PRODUCTOS.md`](../docs/API_PRODUCTOS.md)
+Para más detalles, ejemplos y casos de uso, consulta: [`docs/API_PRODUCTOS.md`](https://github.com/NSaldarriagaV/Ctrl-Store/blob/main/docs/API_PRODUCTOS.md)
 
 ---
 
