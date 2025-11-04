@@ -1,4 +1,3 @@
-# Consumo de API Externa - Bloomberry
 
 ## Descripción
 
