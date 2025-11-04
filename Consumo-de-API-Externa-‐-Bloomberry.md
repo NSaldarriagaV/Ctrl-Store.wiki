@@ -148,5 +148,5 @@ Para cambiar la URL, modifica esta constante.
 ## Referencias
 
 - **API de Bloomberry:** https://bloomberry-app-1067375337365.us-central1.run.app/products/api/
-- **Documentación de nuestra API:** [`docs/API_PRODUCTOS.md`](API_PRODUCTOS.md)
+- **Documentación de nuestra API:** [`docs/API_PRODUCTOS.md`](https://github.com/NSaldarriagaV/Ctrl-Store/blob/main/docs/API_PRODUCTOS.md)
 
