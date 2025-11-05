@@ -1,6 +1,6 @@
 # Inversión de Dependencias en Ctrl+Store
 
-## 📚 ¿Qué es la Inversión de Dependencias?
+##  ¿Qué es la Inversión de Dependencias?
 
 La **Inversión de Dependencias** es el principio **D** de **SOLID**. Establece que:
 
@@ -15,14 +15,14 @@ En otras palabras:
 ### Contexto del Problema
 
 En Ctrl+Store necesitamos generar **reportes de ventas** en múltiples formatos:
-- 📄 **CSV** (archivo de texto separado por comas)
-- 📑 **PDF** (documento formateado)
-- 📊 **Excel** (hoja de cálculo)
+-  **CSV** (archivo de texto separado por comas)
+-  **PDF** (documento formateado)
+-  **Excel** (hoja de cálculo)
 
 **Sin inversión de dependencias**, tendríamos código como este (❌ **mala práctica**):
 
 ```python
-# ❌ CÓDIGO MALO - Sin inversión de dependencias
+#  CÓDIGO MALO - Sin inversión de dependencias
 class SalesReportService:
     def generate_csv(self, orders):
         # Lógica específica de CSV mezclada con la lógica de negocio
@@ -53,7 +53,7 @@ class SalesReportService:
 
 ---
 
-## ✅ Solución: Inversión de Dependencias
+##  Solución: Inversión de Dependencias
 
 ### Arquitectura Implementada
 
@@ -278,7 +278,7 @@ class AdminSalesExportView(AdminRequiredMixin, View):
 
 ---
 
-## 🧪 Testabilidad
+##  Testabilidad
 
 ### Pruebas Unitarias con Mock
 
@@ -329,7 +329,7 @@ def test_sales_report_service_builds_rows_correctly(order_factory):
 
 ---
 
-## 📊 Diagrama de Dependencias
+##  Diagrama de Dependencias
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -366,9 +366,9 @@ def test_sales_report_service_builds_rows_correctly(order_factory):
 
 ---
 
-## 🎁 Beneficios de esta Arquitectura
+##  Beneficios de esta Arquitectura
 
-### 1. **Extensibilidad** ✨
+### 1. **Extensibilidad** 
 
 Agregar un nuevo formato es **trivial**:
 
@@ -385,7 +385,7 @@ class JsonReportGenerator(ReportGenerator):
 **Solo necesitas:**
 1. Crear la nueva clase que herede de `ReportGenerator`
 2. Agregarla al `generator_map` en la vista
-3. **No modificar** `SalesReportService` ✅
+3. **No modificar** `SalesReportService` 
 
 ### 2. **Testabilidad** 🧪
 
@@ -393,7 +393,7 @@ class JsonReportGenerator(ReportGenerator):
 - No necesitas librerías externas en tests
 - Pruebas unitarias más rápidas y aisladas
 
-### 3. **Separación de Responsabilidades** 🎯
+### 3. **Separación de Responsabilidades** 
 
 - `SalesReportService`: Lógica de negocio (transformar Orders → filas)
 - `ReportGenerator`: Lógica de formato (transformar filas → bytes)
@@ -405,16 +405,16 @@ class JsonReportGenerator(ReportGenerator):
 - Cambios en la lógica de negocio no afectan los formatos
 - Código más fácil de entender y modificar
 
-### 5. **Principio Abierto/Cerrado (OCP)** 📖
+### 5. **Principio Abierto/Cerrado (OCP)** 
 
 - **Abierto para extensión:** Puedes agregar nuevos formatos
 - **Cerrado para modificación:** No necesitas modificar código existente
 
 ---
 
-## 🔄 Comparación: Con vs Sin Inversión de Dependencias
+##  Comparación: Con vs Sin Inversión de Dependencias
 
-### ❌ Sin Inversión de Dependencias
+###  Sin Inversión de Dependencias
 
 ```python
 class SalesReportService:
@@ -436,7 +436,7 @@ class SalesReportService:
 - Tests necesitan librerías externas
 - Código acoplado y difícil de mantener
 
-### ✅ Con Inversión de Dependencias
+###  Con Inversión de Dependencias
 
 ```python
 class SalesReportService:
@@ -455,7 +455,7 @@ class SalesReportService:
 
 ---
 
-## 📝 Resumen
+##  Resumen
 
 ### ¿Qué es la Inversión de Dependencias?
 
@@ -485,7 +485,7 @@ class SalesReportService:
 
 - **Principio SOLID - D (Dependency Inversion):** https://en.wikipedia.org/wiki/Dependency_inversion_principle
 - **Python ABC Module:** https://docs.python.org/3/library/abc.html
-- **Documentación del proyecto:** `docs/SALES_REPORT_DEPENDENCY_INVERSION.md`
+
 
 ---
 
