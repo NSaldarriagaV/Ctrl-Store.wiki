@@ -4,9 +4,9 @@
 
 ### Información General
 
-**URL Base:** `https://tu-dominio.com` (o `http://127.0.0.1:8000` en desarrollo)
+**URL Base:** `(https://ctrlstore-service-420478585093.us-central1.run.app/)` (o `http://127.0.0.1:8000` en desarrollo)
 
-**Endpoint:** `GET /api/products/in-stock/`
+**Endpoint:** `GET /api/products/in-stock/` completo `https://ctrlstore-service-420478585093.us-central1.run.app/api/products/in-stock/`
 
 **Autenticación:** No requerida (público)
 
